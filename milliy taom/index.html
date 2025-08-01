@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O‘zbek milliy taomlari: palov, shashlik, somsa, manti, norin, sho‘rva retseptlari va narxlari">
+    <meta name="keywords" content="O‘zbek taomlari, palov, shashlik, somsa, manti, norin, sho‘rva, narxlar, sotib olish">
+    <title>Humo Milliy Taomlar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Humo Taomlari</div>
+            <ul>
+                <li><a href="#home">Bosh Sahifa</a></li>
+                <li><a href="#carousel">Karusel</a></li>
+                <li><a href="#recipes">Taomlar</a></li>
+                <li><a href="#prices">Narxlar</a></li>
+                <li><a href="#cart">Savatcha</a></li>
+                <li><a href="#about">Biz Haqimizda</a></li>
+                <li><a href="#contact">Bog‘lanish</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="#cart">🛒 Savatcha (<span id="cart-count">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" style="margin-top: 80px;">
+        <h1>O‘zbek Milliy Taomlariga Xush Kelibsiz!</h1>
+        <p>Eng mazali taomlarni kashf eting: palov, shashlik, somsa, manti, norin, sho‘rva va boshqalar!</p>
+    </section>
+
+    <section id="carousel">
+        <h2>Eng Sevimli Taomlar</h2>
+        <div class="carousel-container">
+            <div class="carousel-slide active">
+                <img src="https://abituriyentlar.uz/wp-content/uploads/2025/03/Milliy-taomlar.jpg" alt="Palov">
+                <div class="carousel-caption">Milliy taomlar</div>
+            </div>
+            <div class="carousel-slide">
+                <img src="https://imageproxy.wolt.com/assets/667a4dd8e4ca5128f6a3b1cc" alt="Shashlik">
+                <div class="carousel-caption">Shashlik – An’anaviy go‘sht taomi</div>
+            </div>
+            <div class="carousel-slide">
+                <img src="https://cdn.uza.uz/2022/01/15/18/53/7lUCqWCbexoVoBI09mkZtcAghMBjiDLz_front.jpg" alt="Somsa">
+                <div class="carousel-caption">Somsa – Tandirda pishirilgan mazali xamir</div>
+            </div>
+            <button class="carousel-prev">◄</button>
+            <button class="carousel-next">►</button>
+        </div>
+    </section>
+
+    <section id="recipes">
+        <h2>Taomlar</h2>
+        <div class="recipe-container">
+            <div class="recipe-card" data-id="palov" data-price="25000">
+                <img src="https://storage.kun.uz/source/1/i2VZMt_TACSXPo5fuZJeqaDg3VKjG1gR.jpg" alt="Palov">
+                <h3 style="margin: 0;">O‘zbek Palovi</h3>
+                <p style="margin: 0;">Guruch, go‘sht, sabzi va ziravorlar bilan tayyorlanadi.</p>
+                <p style="margin: 0; font-weight: bold;">Narx: 25,000 UZS</p>
+                <button class="add-to-cart">Savatchaga qo‘shish</button>
+            </div>
+            <div class="recipe-card" data-id="shashlik" data-price="30000">
+                <img src="https://uzbekistan.travel/storage/app/media/uploaded-files/shashlik.jpg" alt="Shashlik">
+                <h3 style="margin: 0;">Shashlik</h3>
+                <p style="margin: 0;">Marinadlangan go‘shtdan tayyorlanadigan taom.</p>
+                <p style="margin: 0; font-weight: bold;">Narx: 30,000 UZS</p>
+                <button class="add-to-cart">Savatchaga qo‘shish</button>
+            </div>
+            <div class="recipe-card" data-id="somsa" data-price="15000">
+                <img src="https://makepedia.uz/wp-content/uploads/2018/06/samsa.jpg" alt="Somsa">
+                <h3 style="margin: 0;">Somsa</h3>
+                <p style="margin: 0;">Go‘sht yoki qovoqli xamir, tandirda pishiriladi.</p>
+                <p style="margin: 0; font-weight: bold;">Narx: 15,000 UZS</p>
+                <button class="add-to-cart">Savatchaga qo‘shish</button>
+            </div>
+            <div class="recipe-card" data-id="manti" data-price="20000">
+                <img src="https://www.thefooddictator.com/wp-content/uploads/2022/12/uzbekmanti.jpeg" alt="Manti">
+                <h3 style="margin: 0;">Manti</h3>
+                <p style="margin: 0;">Go‘sht yoki qovoq bilan to‘ldirilgan bug‘da pishirilgan xamir taomi.</p>
+                <p style="margin: 0; font-weight: bold;">Narx: 20,000 UZS</p>
+                <button class="add-to-cart">Savatchaga qo‘shish</button>
+            </div>
+            <div class="recipe-card" data-id="norin" data-price="22000">
+                <img src="https://makepedia.uz/wp-content/uploads/2018/08/norin-tayyorlash.jpg" alt="Norin">
+                <h3 style="margin: 0;">Norin</h3>
+                <p style="margin: 0;">Ince kesilgan xamir va go‘sht bilan tayyorlanadigan an’anaviy taom.</p>
+                <p style="margin: 0; font-weight: bold;">Narx: 22,000 UZS</p>
+                <button class="add-to-cart">Savatchaga qo‘shish</button>
+            </div>
+            <div class="recipe-card" data-id="shorva" data-price="18000">
+                <img src="https://ferganatourism.uz/thumb/2/v4SvIoQPtzzx7mlgX_H1gg/1200r1000/d/shurpa-3.jpg" alt="Sho‘rva">
+                <h3 style="margin: 0;">Sho‘rva</h3>
+                <p style="margin: 0;">Go‘sht, sabzavotlar va ziravorlar bilan tayyorlanadigan issiq sho‘rva.</p>
+                <p style="margin: 0; font-weight: bold;">Narx: 18,000 UZS</p>
+                <button class="add-to-cart">Savatchaga qo‘shish</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="cart">
+        <h2>Savatcha</h2>
+        <div id="cart-items">
+            <p>Savatchada hozircha taom yo‘q.</p>
+        </div>
+        <p><strong>Jami:</strong> <span id="cart-total">0 UZS</span></p>
+        <button id="clear-cart">Savatchani tozalash</button>
+    </section>
+
+    <section id="about">
+        <h2>Biz Haqimizda</h2>
+        <p>Biz O‘zbek milliy taomlarini dunyoga targ‘ib qilishni maqsad qilganmiz.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Bog‘lanish</h2>
+        <p>Email: info@humotaomlari.uz | Telefon: +998 99 123 45 67</p>
+    </section>
+
+    <footer>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3051.1993862361855!2d65.36334327645363!3d40.11555987391375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f51c797b04debd5%3A0xca97e59a61ff955a!2sHUMO%20FOOD!5e0!3m2!1sen!2s!4v1753676795351!5m2!1sen!2s" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p>&copy; 2025 Humo Milliy Taomlar. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
